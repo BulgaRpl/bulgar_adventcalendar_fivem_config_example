@@ -1,0 +1,1 @@
+# bulgar_adventcalendar_fivem_config_example
